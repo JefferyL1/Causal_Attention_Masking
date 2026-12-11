@@ -1,0 +1,55 @@
+[INFO] Phase 1 will mix in interventional batches for 10/10 variables (--obs_frac=0.5). Phase 2's joint gamma+theta graph fitting requires the same interventional data for theta's local-intervention contrast.
+=== Phase 1: pretraining a regular full transformer (mask=None -- full attention, no gamma; mixed obs/interventional batches) ===
+[pretrain epoch 1/50] obs_nll=1.4122 int_nll=1.5140
+[pretrain epoch 2/50] obs_nll=1.1633 int_nll=1.2492
+[pretrain epoch 3/50] obs_nll=1.1435 int_nll=1.2037
+[pretrain epoch 4/50] obs_nll=1.1431 int_nll=1.2018
+[pretrain epoch 5/50] obs_nll=1.1326 int_nll=1.1860
+[pretrain epoch 6/50] obs_nll=1.1297 int_nll=1.1871
+[pretrain epoch 7/50] obs_nll=1.1224 int_nll=1.1718
+[pretrain epoch 8/50] obs_nll=1.1256 int_nll=1.1848
+[pretrain epoch 9/50] obs_nll=1.1233 int_nll=1.1647
+[pretrain epoch 10/50] obs_nll=1.1176 int_nll=1.1580
+[pretrain epoch 11/50] obs_nll=1.1192 int_nll=1.1695
+[pretrain epoch 12/50] obs_nll=1.1113 int_nll=1.1544
+[pretrain epoch 13/50] obs_nll=1.1136 int_nll=1.1553
+[pretrain epoch 14/50] obs_nll=1.1139 int_nll=1.1574
+[pretrain epoch 15/50] obs_nll=1.1100 int_nll=1.1540
+[pretrain epoch 16/50] obs_nll=1.1128 int_nll=1.1589
+[pretrain epoch 17/50] obs_nll=1.1092 int_nll=1.1548
+[pretrain epoch 18/50] obs_nll=1.1086 int_nll=1.1480
+[pretrain epoch 19/50] obs_nll=1.1099 int_nll=1.1458
+[pretrain epoch 20/50] obs_nll=1.1083 int_nll=1.1467
+[pretrain epoch 21/50] obs_nll=1.1063 int_nll=1.1505
+[pretrain epoch 22/50] obs_nll=1.1088 int_nll=1.1454
+[pretrain epoch 23/50] obs_nll=1.1083 int_nll=1.1414
+[pretrain epoch 24/50] obs_nll=1.1045 int_nll=1.1442
+[pretrain epoch 25/50] obs_nll=1.1069 int_nll=1.1410
+[pretrain epoch 26/50] obs_nll=1.1056 int_nll=1.1402
+[pretrain epoch 27/50] obs_nll=1.1064 int_nll=1.1347
+[pretrain epoch 28/50] obs_nll=1.1067 int_nll=1.1386
+[pretrain epoch 29/50] obs_nll=1.1029 int_nll=1.1382
+[pretrain epoch 30/50] obs_nll=1.1052 int_nll=1.1319
+[pretrain epoch 31/50] obs_nll=1.1056 int_nll=1.1313
+[pretrain epoch 32/50] obs_nll=1.1060 int_nll=1.1369
+[pretrain epoch 33/50] obs_nll=1.1045 int_nll=1.1315
+[pretrain epoch 34/50] obs_nll=1.1035 int_nll=1.1281
+[pretrain epoch 35/50] obs_nll=1.0981 int_nll=1.1296
+[pretrain epoch 36/50] obs_nll=1.1033 int_nll=1.1322
+[pretrain epoch 37/50] obs_nll=1.0998 int_nll=1.1277
+[pretrain epoch 38/50] obs_nll=1.0989 int_nll=1.1192
+[pretrain epoch 39/50] obs_nll=1.1030 int_nll=1.1299
+[pretrain epoch 40/50] obs_nll=1.1015 int_nll=1.1253
+[pretrain epoch 41/50] obs_nll=1.1000 int_nll=1.1277
+[pretrain epoch 42/50] obs_nll=1.0981 int_nll=1.1222
+[pretrain epoch 43/50] obs_nll=1.1014 int_nll=1.1257
+[pretrain epoch 44/50] obs_nll=1.0978 int_nll=1.1248
+[pretrain epoch 45/50] obs_nll=1.0974 int_nll=1.1214
+[pretrain epoch 46/50] obs_nll=1.0999 int_nll=1.1191
+[pretrain epoch 47/50] obs_nll=1.0979 int_nll=1.1225
+[pretrain epoch 48/50] obs_nll=1.0933 int_nll=1.1175
+[pretrain epoch 49/50] obs_nll=1.0967 int_nll=1.1168
+[pretrain epoch 50/50] obs_nll=1.0972 int_nll=1.1206
+=== Phase 2: joint gamma+theta ENCO graph fitting, 0 epochs x 100 interleaved (fine-tune + graph-param) steps ===
+[graph fitting] total Phase-2 time: 0.0s (0.0 min)
+Saved gamma, theta, edge-probability matrix, and plots to /Users/jefferyl/Projects/6_S950/Causal_Attention_Masking/CaMA/synthetic/example_run/results/cama/linear_var_gaussian/pretrained

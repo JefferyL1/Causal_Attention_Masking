@@ -1,0 +1,50 @@
+[INFO] Phase 1 will mix in interventional batches for 10/10 variables (--obs_frac=0.5). Phase 2's joint gamma+theta graph fitting requires the same interventional data for theta's local-intervention contrast.
+[INFO] --pretrained_model_path '/Users/jefferyl/Projects/6_S950/Causal_Attention_Masking/CaMA/synthetic/example_run/results/cama/nn_nn/pretrained/pretrained_model.pt': found and loaded -- skipping Phase 1 pretraining entirely. Gamma/theta still start fresh (cold-start / --init_skeleton_path warm-start, as configured) since this checkpoint only ever went through Phase 1 (see run_pretrained_transformers_sweep.sh, --graph_epochs 0).
+=== Phase 2: joint gamma+theta ENCO graph fitting, 15 epochs x 100 interleaved (fine-tune + graph-param) steps ===
+[graph epoch 1/15] timing: dist_step=0.0373s graph_step=0.0270s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 1/15] (GAMMA_FROZEN) dist_nll=0.7863 TP=0 FP=0 FN=12 SHD=12 reverse=0 precision=0.000 recall=0.000
+[graph epoch 1/15] gamma: mean 0.000, >0 0.0000, p_gamma q01/q50/q99 0.500/0.500/0.500, max 0.500 | theta: untouched 1.000, >0 0.000, |theta| mean 0.000 max 0.00 | edge prob: mean 0.250, max 0.250, #>0.5 0, #>0.3 0
+[graph epoch 2/15] timing: dist_step=0.0101s graph_step=0.0181s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 2/15] (GAMMA_FROZEN) dist_nll=0.5463 TP=0 FP=0 FN=12 SHD=12 reverse=0 precision=0.000 recall=0.000
+[graph epoch 2/15] gamma: mean 0.000, >0 0.0000, p_gamma q01/q50/q99 0.500/0.500/0.500, max 0.500 | theta: untouched 1.000, >0 0.000, |theta| mean 0.000 max 0.00 | edge prob: mean 0.250, max 0.250, #>0.5 0, #>0.3 0
+[graph epoch 3/15] timing: dist_step=0.0102s graph_step=0.0182s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 3/15] (GAMMA_FROZEN) dist_nll=0.4922 TP=0 FP=0 FN=12 SHD=12 reverse=0 precision=0.000 recall=0.000
+[graph epoch 3/15] gamma: mean 0.000, >0 0.0000, p_gamma q01/q50/q99 0.500/0.500/0.500, max 0.500 | theta: untouched 1.000, >0 0.000, |theta| mean 0.000 max 0.00 | edge prob: mean 0.250, max 0.250, #>0.5 0, #>0.3 0
+[graph epoch 4/15] timing: dist_step=0.0101s graph_step=0.0182s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 4/15] (GAMMA_FROZEN) dist_nll=0.5127 TP=0 FP=0 FN=12 SHD=12 reverse=0 precision=0.000 recall=0.000
+[graph epoch 4/15] gamma: mean 0.000, >0 0.0000, p_gamma q01/q50/q99 0.500/0.500/0.500, max 0.500 | theta: untouched 1.000, >0 0.000, |theta| mean 0.000 max 0.00 | edge prob: mean 0.250, max 0.250, #>0.5 0, #>0.3 0
+[graph epoch 5/15] timing: dist_step=0.0101s graph_step=0.0181s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 5/15] (GAMMA_FROZEN) dist_nll=0.4231 TP=0 FP=0 FN=12 SHD=12 reverse=0 precision=0.000 recall=0.000
+[graph epoch 5/15] gamma: mean 0.000, >0 0.0000, p_gamma q01/q50/q99 0.500/0.500/0.500, max 0.500 | theta: untouched 1.000, >0 0.000, |theta| mean 0.000 max 0.00 | edge prob: mean 0.250, max 0.250, #>0.5 0, #>0.3 0
+[graph epoch 6/15] timing: dist_step=0.0101s graph_step=0.0183s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 6/15] (joint) dist_nll=0.3279 TP=11 FP=14 FN=1 SHD=15 reverse=0 precision=0.440 recall=0.917
+[graph epoch 6/15] gamma: mean -0.334, >0 0.5556, p_gamma q01/q50/q99 0.120/0.620/0.810, max 0.829 | theta: untouched 0.000, >0 0.500, |theta| mean 0.611 max 1.27 | edge prob: mean 0.226, max 0.614, #>0.5 12, #>0.3 26
+[graph epoch 7/15] timing: dist_step=0.0102s graph_step=0.0183s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 7/15] (joint) dist_nll=0.1962 TP=11 FP=13 FN=1 SHD=14 reverse=0 precision=0.458 recall=0.917
+[graph epoch 7/15] gamma: mean -0.786, >0 0.5444, p_gamma q01/q50/q99 0.019/0.654/0.955, max 0.963 | theta: untouched 0.000, >0 0.500, |theta| mean 1.059 max 2.31 | edge prob: mean 0.224, max 0.823, #>0.5 18, #>0.3 25
+[graph epoch 8/15] timing: dist_step=0.0101s graph_step=0.0184s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 8/15] (joint) dist_nll=0.1167 TP=11 FP=8 FN=1 SHD=9 reverse=0 precision=0.579 recall=0.917
+[graph epoch 8/15] gamma: mean -1.412, >0 0.4889, p_gamma q01/q50/q99 0.003/0.427/0.992, max 0.994 | theta: untouched 0.000, >0 0.500, |theta| mean 1.348 max 3.02 | edge prob: mean 0.207, max 0.904, #>0.5 17, #>0.3 21
+[graph epoch 9/15] timing: dist_step=0.0101s graph_step=0.0183s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 9/15] (joint) dist_nll=0.1163 TP=11 FP=5 FN=1 SHD=6 reverse=0 precision=0.688 recall=0.917
+[graph epoch 9/15] gamma: mean -2.083, >0 0.4556, p_gamma q01/q50/q99 0.000/0.348/0.998, max 0.999 | theta: untouched 0.000, >0 0.500, |theta| mean 1.525 max 3.61 | edge prob: mean 0.191, max 0.942, #>0.5 14, #>0.3 20
+[graph epoch 10/15] timing: dist_step=0.0101s graph_step=0.0183s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 10/15] (joint) dist_nll=0.0905 TP=11 FP=4 FN=1 SHD=5 reverse=0 precision=0.733 recall=0.917
+[graph epoch 10/15] gamma: mean -2.793, >0 0.4333, p_gamma q01/q50/q99 0.000/0.258/1.000, max 1.000 | theta: untouched 0.000, >0 0.500, |theta| mean 1.682 max 4.09 | edge prob: mean 0.178, max 0.959, #>0.5 13, #>0.3 17
+[graph epoch 11/15] timing: dist_step=0.0101s graph_step=0.0183s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 11/15] (joint) dist_nll=0.0576 TP=12 FP=1 FN=0 SHD=1 reverse=0 precision=0.923 recall=1.000
+[graph epoch 11/15] gamma: mean -3.580, >0 0.3889, p_gamma q01/q50/q99 0.000/0.128/1.000, max 1.000 | theta: untouched 0.000, >0 0.500, |theta| mean 1.826 max 4.46 | edge prob: mean 0.161, max 0.971, #>0.5 11, #>0.3 15
+[graph epoch 12/15] timing: dist_step=0.0101s graph_step=0.0183s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 12/15] (joint) dist_nll=0.0328 TP=12 FP=1 FN=0 SHD=1 reverse=0 precision=0.923 recall=1.000
+[graph epoch 12/15] gamma: mean -4.343, >0 0.3667, p_gamma q01/q50/q99 0.000/0.029/1.000, max 1.000 | theta: untouched 0.000, >0 0.500, |theta| mean 1.963 max 4.89 | edge prob: mean 0.148, max 0.974, #>0.5 12, #>0.3 13
+[graph epoch 13/15] timing: dist_step=0.0101s graph_step=0.0183s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 13/15] (joint) dist_nll=0.0274 TP=12 FP=0 FN=0 SHD=0 reverse=0 precision=1.000 recall=1.000
+[graph epoch 13/15] gamma: mean -4.974, >0 0.3444, p_gamma q01/q50/q99 0.000/0.007/1.000, max 1.000 | theta: untouched 0.000, >0 0.500, |theta| mean 2.072 max 5.19 | edge prob: mean 0.140, max 0.980, #>0.5 12, #>0.3 13
+[graph epoch 14/15] timing: dist_step=0.0103s graph_step=0.0185s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 14/15] (joint) dist_nll=-0.0045 TP=12 FP=0 FN=0 SHD=0 reverse=0 precision=1.000 recall=1.000
+[graph epoch 14/15] gamma: mean -5.466, >0 0.3333, p_gamma q01/q50/q99 0.000/0.002/1.000, max 1.000 | theta: untouched 0.000, >0 0.500, |theta| mean 2.171 max 5.49 | edge prob: mean 0.133, max 0.980, #>0.5 12, #>0.3 12
+[graph epoch 15/15] timing: dist_step=0.0101s graph_step=0.0184s eval_graphs=1.0 peak_mem=0.00GB
+[graph epoch 15/15] (joint) dist_nll=0.0042 TP=12 FP=0 FN=0 SHD=0 reverse=0 precision=1.000 recall=1.000
+[graph epoch 15/15] gamma: mean -5.891, >0 0.3222, p_gamma q01/q50/q99 0.000/0.001/1.000, max 1.000 | theta: untouched 0.000, >0 0.500, |theta| mean 2.250 max 5.75 | edge prob: mean 0.130, max 0.984, #>0.5 12, #>0.3 12
+[graph fitting] total Phase-2 time: 46.2s (0.8 min)
+Saved gamma, theta, edge-probability matrix, and plots to /Users/jefferyl/Projects/6_S950/Causal_Attention_Masking/CaMA/synthetic/example_run/results/cama/nn_nn

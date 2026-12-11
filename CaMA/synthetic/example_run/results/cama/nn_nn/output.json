@@ -1,0 +1,22 @@
+{
+    "graph_file": "/Users/jefferyl/Projects/6_S950/Causal_Attention_Masking/CaMA/synthetic/example_data/e1_erdos/data_p10_e10_n10000_nn_nn/dag_1_shifted.npz",
+    "adj_matrix_provided": true,
+    "num_vars": 10,
+    "data_obs_shape": [
+        5000,
+        10
+    ],
+    "interventional_only": false,
+    "ground_truth_metrics_computed": true,
+    "note": null,
+    "interventional_vars_used": 10,
+    "obs_rows_used": 5000,
+    "obs_bert_mask_from_data": false,
+    "obs_bert_mask_fraction": null,
+    "split_filter": null,
+    "gamma_only": false,
+    "gamma_only_auto_enabled": false,
+    "gamma_only_auto_reason": null,
+    "evaluation": "directed",
+    "evaluation_note": "Directed: an edge i->j is predicted if gamma[i,j] > 0 and theta[i,j] > 0."
+}

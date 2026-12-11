@@ -1,0 +1,12 @@
+# generated data and results (large; regenerate with the scripts)
+CaMA/synthetic/data/
+CaMA/synthetic/experiments/
+
+# third-party baseline code (1.5 GB; fetched at pinned commits by CaMA/baselines/setup_external.sh)
+CaMA/baselines/external/
+
+# Python / OS / local settings
+__pycache__/
+*.pyc
+.DS_Store
+.claude/settings.local.json

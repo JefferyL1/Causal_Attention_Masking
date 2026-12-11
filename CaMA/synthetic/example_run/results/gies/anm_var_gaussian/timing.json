@@ -1,0 +1,6 @@
+{
+  "train_seconds": 0.048615217208862305,
+  "total_seconds": 0.0588228702545166,
+  "timed": "gies.fit_bic (score construction + search)",
+  "device": "cpu"
+}

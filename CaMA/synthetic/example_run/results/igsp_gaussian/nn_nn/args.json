@@ -1,0 +1,14 @@
+{
+  "graph_file": "/Users/jefferyl/Projects/6_S950/Causal_Attention_Masking/CaMA/synthetic/example_data/e1_erdos/data_p10_e10_n10000_nn_nn/dag_1_shifted.npz",
+  "sample_size_obs": 5000,
+  "sample_size_inters": 500,
+  "seed": 42,
+  "usable_vars_json": null,
+  "partial_interv_frac": null,
+  "out_dir": "/Users/jefferyl/Projects/6_S950/Causal_Attention_Masking/CaMA/synthetic/example_run/results/igsp_gaussian/nn_nn",
+  "alpha": 0.001,
+  "alpha_inv": 0.001,
+  "nruns": 5,
+  "depth": 4,
+  "ci_test": "gaussian"
+}

@@ -1,0 +1,12 @@
+  PASS  igsp_gaussian   linear_var_gaussian  SHD 0   (same as cluster; FP 0 FN 0)   10-DAG reported 0.6 +/- 1.3   13s
+  PASS  igsp_gaussian   anm_var_gaussian     SHD 1   (same as cluster; FP 0 FN 1)   10-DAG reported 5.1 +/- 5.1   3s
+  PASS  igsp_gaussian   nn_nn                SHD 14  (same as cluster; FP 13 FN 6)   10-DAG reported 6.5 +/- 4.7   2s
+  PASS  igsp_rcit       linear_var_gaussian  SHD 1   (same as cluster; FP 1 FN 0)   10-DAG reported 0.7 +/- 1.3   17s
+  PASS  igsp_rcit       anm_var_gaussian     SHD 0   (same as cluster; FP 0 FN 0)   10-DAG reported 1.2 +/- 2.1   12s
+  PASS  igsp_rcit       nn_nn                SHD 7   (same as cluster; FP 6 FN 5)   10-DAG reported 1.6 +/- 2.1   8s
+  PASS  gies            linear_var_gaussian  SHD 0   (same as cluster; Python GIES, cluster used R pcalg; FP 0 FN 0)   10-DAG reported 0 +/- 0   2s
+        args differ from the cluster run: backend='python' (cluster 'pcalg')
+  PASS  gies            anm_var_gaussian     SHD 4   (cluster 3; Python GIES, cluster used R pcalg; FP 4 FN 2)   10-DAG reported 11.1 +/- 4.8   2s
+        args differ from the cluster run: backend='python' (cluster 'pcalg')
+  PASS  gies            nn_nn                SHD 14  (cluster 15; Python GIES, cluster used R pcalg; FP 14 FN 3)   10-DAG reported 8.6 +/- 3.9   1s
+        args differ from the cluster run: backend='python' (cluster 'pcalg')

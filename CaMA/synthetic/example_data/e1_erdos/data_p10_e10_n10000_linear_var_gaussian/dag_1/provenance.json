@@ -1,0 +1,149 @@
+{
+  "dag": 1,
+  "seed": {
+    "base_seed": 1200188836,
+    "dag_seed": 3457211792,
+    "derivation": "dag_seed = int(numpy.random.SeedSequence([base_seed, dag]).generate_state(1)[0]); numpy.random.seed, random.seed and torch.manual_seed are all set to dag_seed before the DAG is sampled (generate_data.seed_everything_for_dag)"
+  },
+  "command": [
+    "generate_data.py",
+    "--mechanism",
+    "linear",
+    "--initial-cause",
+    "uniform",
+    "--intervention-type",
+    "structural",
+    "--struct-interv-distr",
+    "shifted_normal",
+    "--extra-struct-interv-distr",
+    "normal",
+    "--noise",
+    "variable_gaussian",
+    "--nb-nodes",
+    "10",
+    "--nb-dag",
+    "10",
+    "--nb-points",
+    "10000",
+    "--intervention",
+    "--nb-interventions",
+    "10",
+    "--max-nb-target",
+    "1",
+    "--cover",
+    "--standardize",
+    "--seed",
+    "1200188836",
+    "--suffix",
+    "linear_var_gaussian",
+    "--save"
+  ],
+  "cwd": "/data/linjeffe/CaMA/synthetic/e1_erdos",
+  "code": {
+    "git_commit": "9cf3233a7580271db5ea1bca5aa957db8ac112f7",
+    "git_branch": "data_generation",
+    "git_dirty_files": [],
+    "generator_dir": "/home/linjeffe/modules/GRNTransformer/data_generation/dcdi_context/code"
+  },
+  "versions": {
+    "python": "3.11.14",
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "sklearn": "1.8.0",
+    "torch": "2.10.0+cu128",
+    "pandas": "3.0.1"
+  },
+  "threads": {
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "VECLIB_MAXIMUM_THREADS": null,
+    "NUMEXPR_NUM_THREADS": null
+  },
+  "host": "1sum-701-c5-scalar01",
+  "created_utc": "2026-11-10T21:18:32+00:00",
+  "files": {
+    "DAG.npy": {
+      "sha256": "790c90852b152ab705ef635fe5ce6ddefe86e4d43822c0a40d4baac8e73a1bd3",
+      "bytes": 928,
+      "shape": [
+        10,
+        10
+      ],
+      "dtype": "float64"
+    },
+    "args.json": {
+      "sha256": "98f39b994379630ae11dd5f21aeb33b8f6d4c38801dc0409f46809c23202a70a",
+      "bytes": 1292
+    },
+    "data.npy": {
+      "sha256": "64bc6352033f979e5e74cf48107e81378ec824712e6ffa31fde14ffe40480d54",
+      "bytes": 800128,
+      "shape": [
+        10000,
+        10
+      ],
+      "dtype": "float64"
+    },
+    "data_interv.npy": {
+      "sha256": "fbf298e19a37b0cb0386f1fc9e6c48c16de37f04fe6dd89f0f8ac897ad2ba8ef",
+      "bytes": 800128,
+      "shape": [
+        10000,
+        10
+      ],
+      "dtype": "float64"
+    },
+    "data_interv_normal.npy": {
+      "sha256": "1a7eaaf20f3fbfc3d12af1e7ac41c03edd324e1b9db54d4a1612fa271e712d0d",
+      "bytes": 800128,
+      "shape": [
+        10000,
+        10
+      ],
+      "dtype": "float64"
+    },
+    "generator.pkl": {
+      "sha256": "8b488e958beaeb76115207dac807affdea4aa22859656b65b6aa761e13788902",
+      "bytes": 3866
+    },
+    "intervention.csv": {
+      "sha256": "2604df571aa41acf06f2372612222aa49fd6e3bdc713e673e68345e4d791670d",
+      "bytes": 30000
+    },
+    "intervention_normal.csv": {
+      "sha256": "4dfaf291d056462dfeed911248e062ba007f8ee172d9b3f4a0203ff6fb56cf68",
+      "bytes": 30000
+    },
+    "regime.csv": {
+      "sha256": "e9118c6934adec2c4bd9dbab59bdf418f8e0489a268547fa94a2234dbeb87a6c",
+      "bytes": 31000
+    },
+    "regime_normal.csv": {
+      "sha256": "e9118c6934adec2c4bd9dbab59bdf418f8e0489a268547fa94a2234dbeb87a6c",
+      "bytes": 31000
+    },
+    "standardization.npz": {
+      "sha256": "6cc2bc43216c4957eb1292f1a86c9c32b897633180ffbd775945049d8a245489",
+      "bytes": 660
+    }
+  },
+  "raw_pruned": [
+    "data.npy",
+    "data_interv.npy",
+    "data_interv_normal.npy"
+  ],
+  "regenerate": "python regenerate_dag.py /data/linjeffe/CaMA/synthetic/e1_erdos/data_p10_e10_n10000_linear_var_gaussian/dag_1",
+  "enco_npz": {
+    "dag_1_shifted.npz": {
+      "sha256": "b7fd13908df94768f88efc58c71d61da274f36e64600243e56ff65d5c9b14584",
+      "bytes": 802272,
+      "float32": true
+    },
+    "dag_1_knockout.npz": {
+      "sha256": "ab43e8f5b26496627c3ee37234f884ed21975f5f64120f6fd23c201f3abef33c",
+      "bytes": 802272,
+      "float32": true
+    }
+  }
+}

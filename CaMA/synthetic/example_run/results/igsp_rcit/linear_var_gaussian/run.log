@@ -1,0 +1,2 @@
+N=10 obs=5000 settings=10 x 500 rows
+[/Users/jefferyl/Projects/6_S950/Causal_Attention_Masking/CaMA/synthetic/example_run/results/igsp_rcit/linear_var_gaussian] SHD=1 TP=10 FP=1 FN=0 rev=0 P=0.909 R=1.000 | AUROC=n/a AUPRC=n/a skel-AUROC=n/a orient=1.000 | top-k SHD=None | train 14.6s

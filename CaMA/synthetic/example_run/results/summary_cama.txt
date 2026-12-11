@@ -1,0 +1,3 @@
+  PASS  cama            linear_var_gaussian  SHD 1   (cluster 0; FP 1 FN 0)   10-DAG reported 0.5 +/- 1.5   103s
+  PASS  cama            anm_var_gaussian     SHD 0   (same as cluster; FP 0 FN 0)   10-DAG reported 0 +/- 0   104s
+  PASS  cama            nn_nn                SHD 0   (same as cluster; FP 0 FN 0)   10-DAG reported 0.5 +/- 0.5   111s

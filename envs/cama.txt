@@ -1,0 +1,15 @@
+# env "cama" (Python 3.11): data generation, CaMA, ENCO.
+# Pins = the cluster's data-generation env (uhler8 "dcdi"), so the generator reproduces the cluster's data;
+# wandb / seaborn added for the model and ENCO (the cluster ran those in "grn_transform", same torch / numpy).
+numpy==2.4.2
+scipy==1.17.1
+scikit-learn==1.8.0
+pandas==3.0.1
+torch==2.10.0
+networkx==3.6.1
+joblib==1.5.3
+threadpoolctl==3.6.0
+matplotlib==3.10.9
+seaborn==0.13.2
+tqdm==4.67.3
+wandb==0.28.2

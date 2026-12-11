@@ -1,0 +1,863 @@
+{
+ "_about": "Reference for smoke_test_10node.sh: e1_erdos, 10 nodes, DAG 1 of the shifted data. 'dag1' = the cluster run of each method on this exact DAG (its args.json minus paths, and its final metrics); 'ten_dags' = the method's mean / sd over all 10 DAGs of this graph and size (the reported results).",
+ "methods": {
+  "cama": {
+   "label": "CaMA",
+   "linear_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/CaMA/e1_erdos/shifted/graph_learning/data_p10_e10_n10000_linear_var_gaussian/dag_1",
+     "SHD": 0,
+     "FP": 0,
+     "FN": 0,
+     "args": {
+      "model_type": "full",
+      "loss_type": "nll",
+      "use_flow_model": false,
+      "hidden_size": 64,
+      "num_heads": 4,
+      "num_layers": 1,
+      "sigmoid_attn": true,
+      "sigmoid_logn_bias": true,
+      "sigmoid_qk_norm": true,
+      "pre_ln": false,
+      "grad_clip": 0.0,
+      "fixed_order": true,
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "save_model": true,
+      "seed": 42,
+      "use_wandb": false,
+      "pretrain_epochs": 30,
+      "pretrain_iters": 100,
+      "warmup_frac": 0.1,
+      "batch_size": 128,
+      "lr": 0.005,
+      "obs_mask_k": -1,
+      "obs_frac": 0.5,
+      "standardize": false,
+      "standardize_min_std": 0.001,
+      "mixed_batch_model_fitting_during_graph": false,
+      "graph_epochs": 15,
+      "graph_iters": 100,
+      "phase2_lr_model": null,
+      "num_graphs": 1,
+      "max_graph_stacking": 1,
+      "grad_estimator": "approx_exact_theta",
+      "reward_mode": "gradient_approx",
+      "exact_theta": true,
+      "correction_k": null,
+      "int_mask_k": -1,
+      "lambda_sparse": 0.004,
+      "lr_gamma": 0.02,
+      "lr_theta": 0.1,
+      "betas_theta": [
+       0.9,
+       0.999
+      ],
+      "freeze_gamma_epochs": 5,
+      "cold_start_gamma": 0.0,
+      "gamma_only": false,
+      "dcor_prefilter": false,
+      "dcor_epsilon": 0.05,
+      "dcor_max_samples": 4000,
+      "init_skeleton_path": null,
+      "init_gamma_value": 2.0,
+      "neg_gamma_value": null,
+      "restrict_to_skeleton": false,
+      "rows_per_graph": null,
+      "dedupe_parent_sets": false,
+      "autocast_bf16": false,
+      "compile_model": true,
+      "tf32": false,
+      "resume_from": null
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 0.5,
+     "SHD_sd": 1.5,
+     "runs": 10
+    }
+   },
+   "anm_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/CaMA/e1_erdos/shifted/graph_learning/data_p10_e10_n10000_anm_var_gaussian/dag_1",
+     "SHD": 0,
+     "FP": 0,
+     "FN": 0,
+     "args": {
+      "model_type": "full",
+      "loss_type": "nll",
+      "use_flow_model": false,
+      "hidden_size": 64,
+      "num_heads": 4,
+      "num_layers": 1,
+      "sigmoid_attn": true,
+      "sigmoid_logn_bias": true,
+      "sigmoid_qk_norm": true,
+      "pre_ln": false,
+      "grad_clip": 0.0,
+      "fixed_order": true,
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "save_model": true,
+      "seed": 42,
+      "use_wandb": false,
+      "pretrain_epochs": 30,
+      "pretrain_iters": 100,
+      "warmup_frac": 0.1,
+      "batch_size": 128,
+      "lr": 0.005,
+      "obs_mask_k": -1,
+      "obs_frac": 0.5,
+      "standardize": false,
+      "standardize_min_std": 0.001,
+      "mixed_batch_model_fitting_during_graph": false,
+      "graph_epochs": 15,
+      "graph_iters": 100,
+      "phase2_lr_model": null,
+      "num_graphs": 1,
+      "max_graph_stacking": 1,
+      "grad_estimator": "approx_exact_theta",
+      "reward_mode": "gradient_approx",
+      "exact_theta": true,
+      "correction_k": null,
+      "int_mask_k": -1,
+      "lambda_sparse": 0.004,
+      "lr_gamma": 0.02,
+      "lr_theta": 0.1,
+      "betas_theta": [
+       0.9,
+       0.999
+      ],
+      "freeze_gamma_epochs": 5,
+      "cold_start_gamma": 0.0,
+      "gamma_only": false,
+      "dcor_prefilter": false,
+      "dcor_epsilon": 0.05,
+      "dcor_max_samples": 4000,
+      "init_skeleton_path": null,
+      "init_gamma_value": 2.0,
+      "neg_gamma_value": null,
+      "restrict_to_skeleton": false,
+      "rows_per_graph": null,
+      "dedupe_parent_sets": false,
+      "autocast_bf16": false,
+      "compile_model": true,
+      "tf32": false,
+      "resume_from": null
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 0.0,
+     "SHD_sd": 0.0,
+     "runs": 10
+    }
+   },
+   "nn_nn": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/reruns/cama_nn_lam0.03/CaMA/e1_erdos/shifted/graph_learning/data_p10_e10_n10000_nn_nn/dag_1",
+     "SHD": 0,
+     "FP": 0,
+     "FN": 0,
+     "args": {
+      "model_type": "full",
+      "loss_type": "nll",
+      "use_flow_model": true,
+      "hidden_size": 64,
+      "num_heads": 4,
+      "num_layers": 1,
+      "sigmoid_attn": true,
+      "sigmoid_logn_bias": true,
+      "sigmoid_qk_norm": true,
+      "pre_ln": false,
+      "grad_clip": 0.0,
+      "fixed_order": true,
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "save_model": true,
+      "seed": 42,
+      "use_wandb": false,
+      "pretrain_epochs": 30,
+      "pretrain_iters": 100,
+      "warmup_frac": 0.1,
+      "batch_size": 128,
+      "lr": 0.005,
+      "obs_mask_k": -1,
+      "obs_frac": 0.5,
+      "standardize": false,
+      "standardize_min_std": 0.001,
+      "mixed_batch_model_fitting_during_graph": false,
+      "graph_epochs": 15,
+      "graph_iters": 100,
+      "phase2_lr_model": null,
+      "num_graphs": 1,
+      "max_graph_stacking": 1,
+      "grad_estimator": "approx_exact_theta",
+      "reward_mode": "gradient_approx",
+      "exact_theta": true,
+      "correction_k": null,
+      "int_mask_k": -1,
+      "lambda_sparse": 0.03,
+      "lr_gamma": 0.02,
+      "lr_theta": 0.1,
+      "betas_theta": [
+       0.9,
+       0.999
+      ],
+      "freeze_gamma_epochs": 5,
+      "cold_start_gamma": 0.0,
+      "gamma_only": false,
+      "dcor_prefilter": false,
+      "dcor_epsilon": 0.05,
+      "dcor_max_samples": 4000,
+      "init_skeleton_path": null,
+      "init_gamma_value": 2.0,
+      "neg_gamma_value": null,
+      "restrict_to_skeleton": false,
+      "rows_per_graph": null,
+      "dedupe_parent_sets": false,
+      "autocast_bf16": false,
+      "compile_model": true,
+      "tf32": false,
+      "resume_from": null
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 0.5,
+     "SHD_sd": 0.5,
+     "runs": 10
+    }
+   }
+  },
+  "enco": {
+   "label": "ENCO",
+   "linear_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/enco/e1_erdos/shifted/data_p10_e10_n10000_linear_var_gaussian/dag_1",
+     "SHD": 0,
+     "FP": 0,
+     "FN": 0,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "num_epochs": 30,
+      "hidden_size": 64,
+      "use_flow_model": false,
+      "weight_decay": 0.0001,
+      "lambda_sparse": 0.004,
+      "model_iters": 1000,
+      "graph_iters": 100,
+      "batch_size": 128,
+      "lr_model": 0.005,
+      "lr_gamma": 0.02,
+      "lr_theta": 0.1,
+      "GF_num_batches": 1,
+      "GF_num_graphs": 100,
+      "max_graph_stacking": 200,
+      "use_theta_only_stage": false,
+      "theta_only_num_graphs": 4,
+      "theta_only_iters": 1000
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 0.0,
+     "SHD_sd": 0.0,
+     "runs": 10
+    }
+   },
+   "anm_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/enco/e1_erdos/shifted/data_p10_e10_n10000_anm_var_gaussian/dag_1",
+     "SHD": 4,
+     "FP": 1,
+     "FN": 4,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "num_epochs": 30,
+      "hidden_size": 64,
+      "use_flow_model": false,
+      "weight_decay": 0.0001,
+      "lambda_sparse": 0.004,
+      "model_iters": 1000,
+      "graph_iters": 100,
+      "batch_size": 128,
+      "lr_model": 0.005,
+      "lr_gamma": 0.02,
+      "lr_theta": 0.1,
+      "GF_num_batches": 1,
+      "GF_num_graphs": 100,
+      "max_graph_stacking": 200,
+      "use_theta_only_stage": false,
+      "theta_only_num_graphs": 4,
+      "theta_only_iters": 1000
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 5.7,
+     "SHD_sd": 2.1,
+     "runs": 10
+    }
+   },
+   "nn_nn": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/reruns/enco_nn_lam0.03/enco/e1_erdos/shifted/data_p10_e10_n10000_nn_nn/dag_1",
+     "SHD": 1,
+     "FP": 0,
+     "FN": 1,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "num_epochs": 30,
+      "hidden_size": 64,
+      "use_flow_model": true,
+      "weight_decay": 0.0001,
+      "lambda_sparse": 0.03,
+      "model_iters": 1000,
+      "graph_iters": 100,
+      "batch_size": 128,
+      "lr_model": 0.005,
+      "lr_gamma": 0.02,
+      "lr_theta": 0.1,
+      "GF_num_batches": 1,
+      "GF_num_graphs": 100,
+      "max_graph_stacking": 200,
+      "use_theta_only_stage": false,
+      "theta_only_num_graphs": 4,
+      "theta_only_iters": 1000
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 2.0,
+     "SHD_sd": 0.8944,
+     "runs": 10
+    }
+   }
+  },
+  "pacer": {
+   "label": "PACER",
+   "linear_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/reruns/pacer_linear_lam0.03/pacer/e1_erdos/shifted/data_p10_e10_n10000_linear_var_gaussian/dag_1",
+     "SHD": 0,
+     "FP": 0,
+     "FN": 0,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "n_layers": 2,
+      "hdim": 64,
+      "n_steps": 5000,
+      "lr": 0.01,
+      "batch_size": 64,
+      "n_mc_samples": 200,
+      "lambd": 1.35,
+      "fit_analytic": false,
+      "val_frac": 0.2,
+      "threshold": 0.5
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 0.4,
+     "SHD_sd": 0.8,
+     "runs": 10
+    }
+   },
+   "anm_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/reruns/pacer_anm_lam0.03/pacer/e1_erdos/shifted/data_p10_e10_n10000_anm_var_gaussian/dag_1",
+     "SHD": 1,
+     "FP": 0,
+     "FN": 1,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "n_layers": 2,
+      "hdim": 64,
+      "n_steps": 5000,
+      "lr": 0.01,
+      "batch_size": 64,
+      "n_mc_samples": 200,
+      "lambd": 1.35,
+      "fit_analytic": false,
+      "val_frac": 0.2,
+      "threshold": 0.5
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 0.4,
+     "SHD_sd": 0.4899,
+     "runs": 10
+    }
+   },
+   "nn_nn": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/reruns/pacer_nn_lam0.03/pacer/e1_erdos/shifted/data_p10_e10_n10000_nn_nn/dag_1",
+     "SHD": 3,
+     "FP": 3,
+     "FN": 1,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "n_layers": 2,
+      "hdim": 64,
+      "n_steps": 5000,
+      "lr": 0.01,
+      "batch_size": 64,
+      "n_mc_samples": 200,
+      "lambd": 1.35,
+      "fit_analytic": false,
+      "val_frac": 0.2,
+      "threshold": 0.5
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 2.2,
+     "SHD_sd": 1.4,
+     "runs": 10
+    }
+   }
+  },
+  "pacer_analytic": {
+   "label": "PACER-analytic",
+   "linear_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/reruns/pacer_analytic_linear_lam0.03/pacer_analytic/e1_erdos/shifted/data_p10_e10_n10000_linear_var_gaussian/dag_1",
+     "SHD": 0,
+     "FP": 0,
+     "FN": 0,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "n_layers": 2,
+      "hdim": 4,
+      "n_steps": 5000,
+      "lr": 0.01,
+      "batch_size": 64,
+      "n_mc_samples": 200,
+      "lambd": 1.35,
+      "fit_analytic": true,
+      "val_frac": 0.2,
+      "threshold": 0.5
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 0.6,
+     "SHD_sd": 1.2,
+     "runs": 10
+    }
+   },
+   "anm_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/pacer_analytic/e1_erdos/shifted/data_p10_e10_n10000_anm_var_gaussian/dag_1",
+     "SHD": 0,
+     "FP": 0,
+     "FN": 0,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "n_layers": 2,
+      "hdim": 4,
+      "n_steps": 5000,
+      "lr": 0.01,
+      "batch_size": 64,
+      "n_mc_samples": 200,
+      "lambd": 0.18,
+      "fit_analytic": true,
+      "val_frac": 0.2,
+      "threshold": 0.5
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 5.9,
+     "SHD_sd": 3.1448,
+     "runs": 10
+    }
+   },
+   "nn_nn": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/reruns/pacer_analytic_nn_lam0.1/pacer_analytic/e1_erdos/shifted/data_p10_e10_n10000_nn_nn/dag_1",
+     "SHD": 14,
+     "FP": 8,
+     "FN": 10,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "n_layers": 2,
+      "hdim": 4,
+      "n_steps": 5000,
+      "lr": 0.01,
+      "batch_size": 64,
+      "n_mc_samples": 200,
+      "lambd": 4.5,
+      "fit_analytic": true,
+      "val_frac": 0.2,
+      "threshold": 0.5
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 6.7,
+     "SHD_sd": 3.0348,
+     "runs": 10
+    }
+   }
+  },
+  "dcdi": {
+   "label": "DCDI",
+   "linear_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/dcdi/e1_erdos/shifted/data_p10_e10_n10000_linear_var_gaussian/dag_1",
+     "SHD": 1,
+     "FP": 0,
+     "FN": 1,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "use_flow_model": false,
+      "reg_coeff": 0.5,
+      "num_layers": 2,
+      "hid_dim": 16,
+      "lr": 0.001,
+      "train_batch_size": 64,
+      "num_train_iter": 1000000,
+      "gpu": false,
+      "threads": 4,
+      "keep_data": false,
+      "float64": true,
+      "time_budget": 0.0,
+      "model": "DCDI-G",
+      "time_limited": false
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 1.5,
+     "SHD_sd": 0.8062,
+     "runs": 10
+    }
+   },
+   "anm_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/dcdi/e1_erdos/shifted/data_p10_e10_n10000_anm_var_gaussian/dag_1",
+     "SHD": 1,
+     "FP": 0,
+     "FN": 1,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "use_flow_model": false,
+      "reg_coeff": 0.5,
+      "num_layers": 2,
+      "hid_dim": 16,
+      "lr": 0.001,
+      "train_batch_size": 64,
+      "num_train_iter": 1000000,
+      "gpu": false,
+      "threads": 4,
+      "keep_data": false,
+      "float64": true,
+      "time_budget": 0.0,
+      "model": "DCDI-G",
+      "time_limited": false
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 2.8,
+     "SHD_sd": 1.8868,
+     "runs": 10
+    }
+   },
+   "nn_nn": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/dcdi/e1_erdos/shifted/data_p10_e10_n10000_nn_nn/dag_1",
+     "SHD": 2,
+     "FP": 2,
+     "FN": 2,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "use_flow_model": true,
+      "reg_coeff": 0.5,
+      "num_layers": 2,
+      "hid_dim": 16,
+      "lr": 0.001,
+      "train_batch_size": 64,
+      "num_train_iter": 1000000,
+      "gpu": false,
+      "threads": 4,
+      "keep_data": false,
+      "float64": true,
+      "time_budget": 0.0,
+      "model": "DCDI-DSF",
+      "time_limited": false
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 3.6,
+     "SHD_sd": 1.9079,
+     "runs": 10
+    }
+   }
+  },
+  "gies": {
+   "label": "GIES",
+   "linear_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/gies/e1_erdos/shifted/data_p10_e10_n10000_linear_var_gaussian/dag_1",
+     "SHD": 0,
+     "FP": 0,
+     "FN": 0,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "backend": "pcalg",
+      "lam": "bic",
+      "phases": "forward,backward,turning",
+      "no_iterate": false,
+      "max_degree": 0,
+      "output": "essgraph",
+      "keep_data": false,
+      "pcalg_version": "2.7.12"
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 0.0,
+     "SHD_sd": 0.0,
+     "runs": 10
+    }
+   },
+   "anm_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/gies/e1_erdos/shifted/data_p10_e10_n10000_anm_var_gaussian/dag_1",
+     "SHD": 3,
+     "FP": 3,
+     "FN": 1,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "backend": "pcalg",
+      "lam": "bic",
+      "phases": "forward,backward,turning",
+      "no_iterate": false,
+      "max_degree": 0,
+      "output": "essgraph",
+      "keep_data": false,
+      "pcalg_version": "2.7.12"
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 11.1,
+     "SHD_sd": 4.7843,
+     "runs": 10
+    }
+   },
+   "nn_nn": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/gies/e1_erdos/shifted/data_p10_e10_n10000_nn_nn/dag_1",
+     "SHD": 15,
+     "FP": 15,
+     "FN": 2,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "backend": "pcalg",
+      "lam": "bic",
+      "phases": "forward,backward,turning",
+      "no_iterate": false,
+      "max_degree": 0,
+      "output": "essgraph",
+      "keep_data": false,
+      "pcalg_version": "2.7.12"
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 8.6,
+     "SHD_sd": 3.9294,
+     "runs": 10
+    }
+   }
+  },
+  "igsp_gaussian": {
+   "label": "IGSP (Gaussian tests)",
+   "linear_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/igsp/e1_erdos/shifted/data_p10_e10_n10000_linear_var_gaussian/dag_1",
+     "SHD": 0,
+     "FP": 0,
+     "FN": 0,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "alpha": 0.001,
+      "alpha_inv": 0.001,
+      "nruns": 5,
+      "depth": 4,
+      "ci_test": "gaussian"
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 0.6,
+     "SHD_sd": 1.2806,
+     "runs": 10
+    }
+   },
+   "anm_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/igsp_gaussian/e1_erdos/shifted/data_p10_e10_n10000_anm_var_gaussian/dag_1",
+     "SHD": 1,
+     "FP": 0,
+     "FN": 1,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "alpha": 0.001,
+      "alpha_inv": 0.001,
+      "nruns": 5,
+      "depth": 4,
+      "ci_test": "gaussian"
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 5.1,
+     "SHD_sd": 5.1468,
+     "runs": 10
+    }
+   },
+   "nn_nn": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/igsp_gaussian/e1_erdos/shifted/data_p10_e10_n10000_nn_nn/dag_1",
+     "SHD": 14,
+     "FP": 13,
+     "FN": 6,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "alpha": 0.001,
+      "alpha_inv": 0.001,
+      "nruns": 5,
+      "depth": 4,
+      "ci_test": "gaussian"
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 6.5,
+     "SHD_sd": 4.7381,
+     "runs": 10
+    }
+   }
+  },
+  "igsp_rcit": {
+   "label": "IGSP (RCIT)",
+   "linear_var_gaussian": {
+    "dag1": {
+     "host": "uhler12",
+     "run_dir": "/home/linjeffe/projects/CaMA/experiments/synthetic/reruns/igsp_rcit_linear/igsp/e1_erdos/shifted/data_p10_e10_n10000_linear_var_gaussian/dag_1",
+     "SHD": 1,
+     "FP": 1,
+     "FN": 0,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "alpha": 0.001,
+      "alpha_inv": 0.001,
+      "nruns": 5,
+      "depth": 4,
+      "ci_test": "rcit"
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 0.7,
+     "SHD_sd": 1.2689,
+     "runs": 10
+    }
+   },
+   "anm_var_gaussian": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/igsp/e1_erdos/shifted/data_p10_e10_n10000_anm_var_gaussian/dag_1",
+     "SHD": 0,
+     "FP": 0,
+     "FN": 0,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "alpha": 0.001,
+      "alpha_inv": 0.001,
+      "nruns": 5,
+      "depth": 4,
+      "ci_test": "rcit"
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 1.2,
+     "SHD_sd": 2.1354,
+     "runs": 10
+    }
+   },
+   "nn_nn": {
+    "dag1": {
+     "host": "uhler8",
+     "run_dir": "/data/linjeffe/CaMA/experiments/synthetic/igsp/e1_erdos/shifted/data_p10_e10_n10000_nn_nn/dag_1",
+     "SHD": 7,
+     "FP": 6,
+     "FN": 5,
+     "args": {
+      "sample_size_obs": 5000,
+      "sample_size_inters": 500,
+      "seed": 42,
+      "alpha": 0.001,
+      "alpha_inv": 0.001,
+      "nruns": 5,
+      "depth": 4,
+      "ci_test": "rcit"
+     }
+    },
+    "ten_dags": {
+     "SHD_mean": 1.6,
+     "SHD_sd": 2.1071,
+     "runs": 10
+    }
+   }
+  }
+ }
+}

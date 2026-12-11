@@ -1,0 +1,2 @@
+N=10 rows=10000 target sets=11 backend=python
+[/Users/jefferyl/Projects/6_S950/Causal_Attention_Masking/CaMA/synthetic/example_run/results/gies/anm_var_gaussian] SHD=4 TP=2 FP=4 FN=2 rev=2 P=0.333 R=0.500 | AUROC=n/a AUPRC=n/a skel-AUROC=n/a orient=0.500 | top-k SHD=None | train 0.0s

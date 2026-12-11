@@ -1,0 +1,12 @@
+# env "cama_pacer" (Python 3.11): PACER and PACER-analytic (JAX).
+# Pins = the cluster env "pacer" (uhler8); torch (CPU) and scikit-learn are only for the shared metrics (common.py).
+jax==0.10.2
+jaxlib==0.10.2
+optax==0.2.8
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+pandas==3.0.5
+networkx==3.6.1
+torch==2.15.0
+matplotlib==3.11.1

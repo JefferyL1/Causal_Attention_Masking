@@ -1,0 +1,6 @@
+{
+  "train_seconds": 8.531258821487427,
+  "total_seconds": 9.823925018310547,
+  "timed": "sufficient statistics + igsp search (all nruns)",
+  "device": "cpu"
+}

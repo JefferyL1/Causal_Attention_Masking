@@ -1,0 +1,18 @@
+{
+  "graph_file": "/Users/jefferyl/Projects/6_S950/Causal_Attention_Masking/CaMA/synthetic/example_data/e1_erdos/data_p10_e10_n10000_linear_var_gaussian/dag_1_shifted.npz",
+  "sample_size_obs": 5000,
+  "sample_size_inters": 500,
+  "seed": 42,
+  "usable_vars_json": null,
+  "partial_interv_frac": null,
+  "out_dir": "/Users/jefferyl/Projects/6_S950/Causal_Attention_Masking/CaMA/synthetic/example_run/results/gies/linear_var_gaussian",
+  "backend": "python",
+  "lam": "bic",
+  "phases": "forward,backward,turning",
+  "no_iterate": false,
+  "max_degree": 0,
+  "output": "essgraph",
+  "rscript": "Rscript",
+  "keep_data": false,
+  "gies_version": "0.0.3"
+}

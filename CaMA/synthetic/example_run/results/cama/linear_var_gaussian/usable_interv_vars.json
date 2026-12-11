@@ -1,0 +1,17 @@
+{
+    "num_vars": 10,
+    "usable_vars": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+    ],
+    "missing_vars": [],
+    "partial_interv_frac": 1.0
+}
